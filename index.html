@@ -647,7 +647,7 @@ footer span{ color: var(--green); opacity: 0.6; }
       <div class="about-grid">
         <p class="reveal">Engineer with a background in <strong>Control &amp; Automation</strong>, now specializing in <strong>Data Engineering</strong> (Postgraduate Diploma in Big Data &amp; Decision Making, ISEP). Before moving into data, I spent 4+ years at an electrical engineering company working with cost estimates, sales KPIs and project data.</p>
         <p class="reveal">I have worked with data since my research years — collecting, validating and structuring it — with <strong>three co-authored scientific publications</strong>. I build reliable, traceable pipelines with a constant focus on data quality. My interests: data in the financial sector and data security. Open to junior/trainee opportunities in data.</p>
-        <p class="reveal">Most recently I built an <strong>LLM-based job-screening workflow</strong> (n8n + Claude API) that is <span class="hl">in production</span>: it evaluates job postings against a verified profile, with guardrails against invented facts and alerts when something fails.</p>
+        <p class="reveal">Most recently I built an <strong>LLM-based job-screening workflow</strong> (n8n + Claude API) that <span class="hl">ran daily for 8 days</span> on real job alerts: it evaluates postings against a verified profile, with guardrails against invented facts and alerts when something fails.</p>
       </div>
     </section>
 
@@ -668,7 +668,7 @@ footer span{ color: var(--green); opacity: 0.6; }
         </div>
         <div class="skill-group reveal">
           <h3>llm_applications</h3>
-          <p class="group-note">// personal project, in production since Nov 2026</p>
+          <p class="group-note">// personal project, ran in production 19–26 Nov 2026</p>
           <div class="tags"><span class="tag">Claude API</span><span class="tag">Prompt &amp; context engineering</span><span class="tag">Structured JSON output</span><span class="tag">Prompt caching</span><span class="tag">n8n</span><span class="tag">Gmail &amp; Google Sheets integrations</span></div>
         </div>
         <div class="skill-group reveal">
@@ -807,10 +807,10 @@ footer span{ color: var(--green); opacity: 0.6; }
 
       <div class="card-grid">
         <div class="card reveal">
-          <span class="c-status">[ PERSONAL · IN PRODUCTION ]</span>
+          <span class="c-status">[ PERSONAL · RAN 19–26 NOV 2026 ]</span>
           <h3>LLM Job Application Assistant</h3>
           <p>Use an LLM to screen job postings and tailor CVs faster, without letting it invent experience or round numbers up. A daily <strong style="color:#cfe8cf;font-weight:600;">n8n</strong> workflow reads LinkedIn job alerts, applies a free rule-based pre-filter and asks the <strong style="color:#cfe8cf;font-weight:600;">Claude API</strong> to score each posting (0–100) against a verified master profile, returning structured JSON. Postings scoring 60+ arrive by email with a tailored CV and cover letter; every result is logged in Google Sheets. I review and submit every application myself.</p>
-          <p class="c-origin-note">Found in testing: responses were truncated because adaptive thinking used 5,764 of 6,000 output tokens, fixed through the thinking configuration and token limit. Unreadable responses are flagged instead of discarded, and failures send an email alert. Measured cost: ≈ US$ 0.04 per posting.</p>
+          <p class="c-origin-note">Found in testing: responses were truncated because adaptive thinking used 5,764 of 6,000 output tokens, fixed through the thinking configuration and token limit. Unreadable responses are flagged instead of discarded, and failures send an email alert. Measured cost: ≈ US$ 0.04 per posting. In 8 days of real use (19–26 Nov 2026), 5 roles scored 60+ and reached my inbox with a tailored CV; duplicates and a Google Sheets credential error were caught by the alerts and are documented in the repository.</p>
           <div class="c-tags"><span>n8n</span><span>Claude API</span><span>Python</span><span>python-docx</span><span>Gmail</span><span>Google Sheets</span></div>
           <div class="card-links">
             <a class="card-link-btn primary" href="https://github.com/aavelarbelo/llm-job-application-assistant" target="_blank" rel="noopener">GitHub ↗</a>

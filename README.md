@@ -17,7 +17,7 @@ Source code of my personal website and portfolio, published with GitHub Pages:
 
 | Section | Content |
 |---|---|
-| About | Background, transition into data, the LLM workflow I run in production |
+| About | Background, transition into data, the LLM job-screening workflow I built and ran |
 | Skills | Core stack, postgraduate foundations, LLM applications, what I am currently learning |
 | Experience | INEGI (research), SIEL Engenharia (cost estimates, sales KPIs, projects), earlier roles |
 | Education | ISEP postgraduate diploma, FEUP, BSc in Control & Automation Engineering |
